@@ -12,8 +12,9 @@ WHEREAS, the partners herein desire to enter into a Memorandum of Understanding 
 the services to be provided by this partnership; 
 
 ## I. Description of Partners
-For each member of the partnership, provide some background on the organization and
-its work regarding Sacramento's technology community.
+Staffed by community leaders that are passionate about coalescing the technology scene in Sacramento, we support our area's usergroups, conferences, and most importantly, people, through mentoring, financial support, training, and logistics.
+
+[provide some background on the co-working space and its work regarding Sacramento's technology community.]
 
 ## II. History of Relationship
 - Provide a brief history of the collaborative relationship between the partners, including when and
