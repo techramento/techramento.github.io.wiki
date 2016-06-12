@@ -16,19 +16,12 @@ Staffed by community leaders that are passionate about coalescing the technology
 
 [provide some background on the co-working space and its work regarding Sacramento's technology community.]
 
-## II. History of Relationship
-- Provide a brief history of the collaborative relationship between the partners, including when and
-under what circumstances the relationship began and when each partner joined the collaboration. Specify how often the collaborators meet.
-- Describe any changes in the collaboration, including an explanation or description of any new or
-additional partners that have been added, or any partners that would no longer participate.
-- Describe the critical and long-range goals of the collaboration.
-
-## III. Development of Partnership
+## II. Development of Partnership
 - Discuss the circumstances under which this application began and how recent collaboration aided
 in the development of the application.
 - Specify the extent of each party’s participation in developing the partnership.
 
-## IV. Roles and Responsibilities
+## III. Roles and Responsibilities
 NOW, THEREFORE, it is hereby agreed by and between the partners as follows:
 - Clearly state the roles and responsibilities each organization or agency will assume to ensure the
 success of the proposed project.
@@ -52,10 +45,10 @@ goals and to sustain the project once grant funds are no longer available.
 
 #### (a) ...
 
-## V. Timeline
+## IV. Timeline
 Responsibilities under this Memorandum of Understanding would commence MM/DD/YYYY and through MM/DD/YYYY, subject to renewal upon expiration.
 
-## VI. Commitment to Partnership
+## V. Commitment to Partnership
 We, the undersigned have read and agree with this Memorandum of Understanding. Further, we have reviewed the
 proposed partnership and approve it. 
 
